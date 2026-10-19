@@ -99,7 +99,7 @@ Familiar: JavaScript, C++
 **Frameworks & Libraries**  
 Backend: Flask, RabbitMQ, Nats, Consul, Redis, MySQL, PostgreSQL  
 Frontend & Mobile: Vue.js, React, Flutter  
-Machine Learning: PyTorch, TensorFlow, Hugging Face Transformers
+Machine Learning: PyTorch, TensorFlow, Hugging Face Transformers  
 AI Agent Developerment: Tool Calling, Model Context Protocol, Genkit
 
 **Systems & Infrastructure**  
