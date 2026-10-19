@@ -11,22 +11,34 @@ redirect_from:
 
 Research Interests
 ======
-My research interests center on machine learning and its practical applications, with a particular focus on the systems infrastructure that supports efficient model development and deployment. I am broadly interested in distributed systems, high-performance computing, and the intersection of compiler design with modern ML frameworks and execution runtimes.
+Center on machine learning and its practical applications, with a particular focus on the systems infrastructure that supports efficient model development and deployment. I am broadly interested in distributed systems, high-performance computing, and the intersection of compiler design with modern ML frameworks and execution runtimes.
 
 Education
 ======
-**Bachelor of Engineering, Computer Application Engineering**  
-Quanzhou Vocational and Technical University, Quanzhou, Fujian, China  
-September 2022 – June 2026 | GPA: 80.92/100
-
 **Master of Engineering, Software Engineering**  
 University of Tartu, Tartu, Estonia  
 September 2026 – Present
 
+**Bachelor of Engineering, Computer Application Engineering**  
+Quanzhou Vocational and Technical University, Quanzhou, Fujian, China  
+September 2022 – June 2026 | GPA: 80.92/100
+
 Technical Projects
 ======
 
-**Feas Online Judge** *(May 2024 – Present)*  
+**[DecMa](https://github.com/lancehuang245/decma)** *(May 2026 – Present)*  
+*Independent Developer*
+
+A cross-platform cryptocurrency market analysis platform built with Flutter and Dart, integrating real-time derivatives market data, quantitative analytics, and an LLM-powered trading decision-support agent.
+
+- Architected a cross-platform desktop application using Flutter, Riverpod, and Fluent UI, featuring custom-rendered candlestick charts, market news aggregation, and streaming AI analysis.
+- Engineered a Bybit market-data pipeline with 1-second candlestick updates, paginated historical data retrieval, and multi-timeframe analysis incorporating EMA, MACD, RSI, ATR, VWAP, and volatility indicators.
+- Developed a multi-provider LLM agent using Genkit, supporting Anthropic, OpenAI, and Codex models with streaming responses, multi-turn tool calling, and dynamic MCP integrations for market, on-chain, and web data.
+- Designed a deterministic trade-plan validation and risk assessment engine to verify entry zones, stop-loss and take-profit levels, reward-to-risk ratios, and candle-based entry conditions, preventing invalid AI-generated trading signals from being displayed.
+- Integrated financial news from the Federal Reserve, BLS, BEA, Finnhub, and Marketaux, implementing source-specific caching, event classification, and fault isolation to improve data reliability.
+- Implemented secure credential management with OAuth 2.0 PKCE and platform-backed encrypted storage, alongside automated testing and cross-platform release builds through GitHub Actions.
+
+**[Feas Online Judge](https://github.com/lancehuang245/feasoj)** *(May 2024 – Present)*  
 *Independent Developer*
 
 A production-grade online judge system for competitive programming, implemented as a Go-based microservices architecture with an emphasis on high concurrency and automated content moderation.
@@ -42,17 +54,6 @@ A production-grade online judge system for competitive programming, implemented 
 - Implemented a real-time user platform in Vue.js with live submission tracking
   via Server-Sent Events (SSE) and integrated community forums
 - Supports evaluation of solutions in Java, C++, Python, Pascal, Rust, and PHP
-
-**Zephyr** *(June 2023 – Present)*  
-*Independent Developer*
-
-A cross-platform weather application for iOS and Android, developed with
-Flutter and a Golang backend service.
-
-- Implemented Redis-based data caching to ensure low-latency access to global
-  weather data
-- Designed custom Android home-screen widgets for ambient real-time weather
-  display
 
 <p style="text-align: center;">
   <a href="https://github.com/LanceHuang245" target="_blank" rel="noopener noreferrer" class="btn">View More Projects on GitHub</a>
@@ -96,9 +97,10 @@ Proficient: Go, Dart, Python
 Familiar: JavaScript, C++
 
 **Frameworks & Libraries**  
-Backend: Flask, RabbitMQ, Consul, Redis, MySQL, PostgreSQL  
+Backend: Flask, RabbitMQ, Nats, Consul, Redis, MySQL, PostgreSQL  
 Frontend & Mobile: Vue.js, React, Flutter  
 Machine Learning: PyTorch, TensorFlow, Hugging Face Transformers
+AI Agent Developerment: Tool Calling, Model Context Protocol, Genkit
 
 **Systems & Infrastructure**  
 Docker, Linux server administration, Nginx, Git-based CI/CD pipelines
