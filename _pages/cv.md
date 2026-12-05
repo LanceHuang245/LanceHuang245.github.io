@@ -1,81 +1,78 @@
 ---
 layout: archive
-title: "Curriculum Vitae"
+title: "Linxing Huang"
 permalink: /
 author_profile: true
 redirect_from:
   - /resume
+  - /cv
 ---
 
 {% include base_path %}
 
-Research Interests
+About
 ======
-Center on machine learning and its practical applications, with a particular focus on the systems infrastructure that supports efficient model development and deployment. I am broadly interested in distributed systems, high-performance computing, and the intersection of compiler design with modern ML frameworks and execution runtimes.
+Software Engineering MSc student at the **University of Tartu**, backend engineer, and 0-to-1 product builder.
 
-Education
-======
-**Master of Engineering, Software Engineering**  
-University of Tartu, Tartu, Estonia  
-September 2026 – Present
+I enjoy owning products end to end — from low-latency Go and PostgreSQL architectures to shipping cross-platform tools real users actually rely on. Having interned on backend and on-chain risk analytics systems in the Web3 industry, I'm actively expanding deeper into Web3 engineering while building toward launching my own business in software and Web3.
 
-**Bachelor of Engineering, Computer Application Engineering**  
-Quanzhou Vocational and Technical University, Quanzhou, Fujian, China  
-September 2022 – June 2026 | GPA: 80.92/100
+Currently open to high-ownership backend, software engineering, and Web3-adjacent internships or part-time roles in Estonia or remote — and always glad to connect with founders and builders.
 
-Technical Projects
+Experience
 ======
 
-**[DecMa](https://github.com/lancehuang245/decma)** *(May 2026 – Present)*  
-*Independent Developer*
+**Software Engineer Intern**  
+Xiamen Xunlian Information Technology Co., Ltd. (Bitdinosaur Technology Co., Ltd.) · Xiamen, China  
+September 2025 – March 2026
 
-A cross-platform cryptocurrency market analysis platform built with Flutter and Dart, integrating real-time derivatives market data, quantitative analytics, and an LLM-powered trading decision-support agent.
+- Refactored user data-access layers in Go and PostgreSQL, cutting API response latency from ~1,700 ms to under 180 ms (~90% reduction / ~10x faster).
+- Designed and built a real-time backend analytics dashboard API supporting internal operations and **on-chain address risk assessment**.
+- Engineered a proactive risk-monitoring module using Go and PostgreSQL views to automatically detect and flag anomalous account and IP activity.
+- Re-architected notification push, IAM, and subscription services into a microservices architecture to improve scalability and maintainability.
 
-- Architected a cross-platform desktop application using Flutter, Riverpod, and Fluent UI, featuring custom-rendered candlestick charts, market news aggregation, and streaming AI analysis.
-- Engineered a Bybit market-data pipeline with 1-second candlestick updates, paginated historical data retrieval, and multi-timeframe analysis incorporating EMA, MACD, RSI, ATR, VWAP, and volatility indicators.
-- Developed a multi-provider LLM agent using Genkit, supporting Anthropic, OpenAI, and Codex models with streaming responses, multi-turn tool calling, and dynamic MCP integrations for market, on-chain, and web data.
-- Designed a deterministic trade-plan validation and risk assessment engine to verify entry zones, stop-loss and take-profit levels, reward-to-risk ratios, and candle-based entry conditions, preventing invalid AI-generated trading signals from being displayed.
-- Integrated financial news from the Federal Reserve, BLS, BEA, Finnhub, and Marketaux, implementing source-specific caching, event classification, and fault isolation to improve data reliability.
-- Implemented secure credential management with OAuth 2.0 PKCE and platform-backed encrypted storage, alongside automated testing and cross-platform release builds through GitHub Actions.
+Selected Projects
+======
 
-**[Feas Online Judge](https://github.com/lancehuang245/feasoj)** *(May 2024 – Present)*  
-*Independent Developer*
+**[DecMa](https://github.com/LanceHuang245/DecMa)** *(May 2026 – Present)*  
+*Independent Builder · Crypto Market Analysis Platform (Flutter · Dart · Genkit · MCP)*
 
-A production-grade online judge system for competitive programming, implemented as a Go-based microservices architecture with an emphasis on high concurrency and automated content moderation.
+A cross-platform cryptocurrency derivatives analysis platform combining real-time market streams, quantitative indicators, financial news aggregation, and AI-assisted trade decision support.
 
-- Designed a Docker container pooling strategy that increased concurrent code
-  evaluation capacity by 500%
-- Engineered an asynchronous judging pipeline via RabbitMQ, achieving a
-  four-fold improvement in system throughput and a substantial reduction in
-  queue latency
-- Developed and deployed two domain-specific ML models—*ImageGuard* (image
-  moderation) and *ProfanityDetector* (text filtering)—reducing content policy
-  violations by approximately 85%
-- Implemented a real-time user platform in Vue.js with live submission tracking
-  via Server-Sent Events (SSE) and integrated community forums
-- Supports evaluation of solutions in Java, C++, Python, Pascal, Rust, and PHP
+- Engineered a Bybit Linear market-data pipeline with 1-second candlestick updates, paginated historical retrieval, and multi-timeframe technical indicators (EMA, MACD, RSI, ATR, VWAP, volatility).
+- Built a deterministic trade-plan validation and risk engine to verify entry zones, stop-loss/take-profit levels, and reward-to-risk ratios before surfacing AI-generated trade plans.
+- Integrated multi-provider LLM agents (Anthropic, OpenAI, Codex via Genkit) with streaming tool calling and dynamic MCP integrations for market, on-chain, and web data.
+- Aggregated macroeconomic and market feeds (Federal Reserve, BLS, BEA, Finnhub, Marketaux) with source-specific caching and fault isolation, plus OAuth 2.0 PKCE, encrypted local credential storage, and automated cross-platform CI/CD releases.
+
+**[Calliope](https://github.com/LanceHuang245/Calliope)** *(2026 – Present)*  
+*Independent Builder · Local-First Knowledge Base (Rust · Native UI)*
+
+A local-first, cross-platform Markdown knowledge base written in Rust, designed around user-owned plain files and zero intermediary servers.
+
+- Architected a modular Rust workspace (`calliope-core`, `calliope-sync`, native `app` layer) rendering native UI across Windows, macOS, Linux, Android, and iOS via Native Shell (`nsh`).
+- Implemented vault-wide wiki links, backlinks, an interactive graph view, and native Rust Mermaid diagram rendering without a WebView.
+- Built direct three-way sync over WebDAV and S3 with conflict-safe copies, atomic writes, and OS keyring credential storage.
+
+**[Feas Online Judge](https://github.com/LanceHuang245/FeasOJ)** *(May 2024 – Present)*  
+*Independent Builder · High-Concurrency Online Judge (Go · Docker · RabbitMQ · Vue.js)*
+
+A production-grade microservices online judge for competitive programming focused on sandboxed execution performance and throughput.
+
+- Designed a Docker container pooling strategy that increased concurrent code evaluation capacity by **500%**, supporting sandboxed execution across Java, C++, Python, Pascal, Rust, and PHP.
+- Engineered an asynchronous judging pipeline with RabbitMQ, achieving a **4x throughput improvement** and significantly lower queue latency.
+- Built a real-time Vue.js frontend with Server-Sent Events (SSE) live submission tracking, community forums, and automated content moderation (reducing policy violations by ~85%).
+- Published a 2025 journal paper documenting the Go + Docker container-pool performance optimization.
 
 <p style="text-align: center;">
   <a href="https://github.com/LanceHuang245" target="_blank" rel="noopener noreferrer" class="btn">View More Projects on GitHub</a>
 </p>
 
-Professional Experience
+Education
 ======
+**MSc in Software Engineering**  
+University of Tartu, Tartu, Estonia · *September 2026 – Present*
 
-**Software Engineer Intern**  
-Xiamen Xunlian Information Technology Co., Ltd. (Bitdinosaur Technology Co., Ltd.), Xiamen, Fujian  
-September 2025 – March 2026
-
-- Engineered a proactive risk-monitoring module in Go, leveraging PostgreSQL
-  views to automatically detect and flag anomalous account and IP behaviors
-- Refactored user data access layers, reducing API response latency from
-  approximately 1,700 ms to under 180 ms (>99% reduction)
-- Designed and implemented a backend analytics dashboard API providing
-  real-time operational data for internal management and on-chain address risk
-  assessment
-- Re-architected notification push, IAM, and subscription systems under a
-  microservices paradigm, improving scalability, maintainability, and feature
-  extensibility
+**BEng in Computer Application Engineering**  
+Quanzhou Vocational and Technical University, Quanzhou, China · *September 2022 – June 2026*
 
 Publications
 ======
@@ -83,24 +80,16 @@ Publications
   {% include archive-single-cv.html %}
 {% endfor %}</ul>
 
-Honors & Awards
-======
-- Third Prize, Huawei ICT Competition, Programming Track, Fujian Province (2025)
-- Third Prize, Huawei ICT Competition, Linux Track, Fujian Province (2023)
-- Second Prize, Program Algorithm Design Competition, Quanzhou Vocational and
-  Technical University (2022)
-
 Technical Skills
 ======
-**Programming Languages**  
-Proficient: Go, Dart, Python  
-Familiar: JavaScript, C++
+- **Languages:** Go, Dart, Rust, Python, JavaScript, C++
+- **Backend & Data:** PostgreSQL, Redis, MySQL, RabbitMQ, NATS, Consul, Gin, Flask, Microservices
+- **Systems & Infrastructure:** Docker, Linux, Nginx, GitHub Actions / CI/CD
+- **Apps & Web:** Flutter, Vue.js, React
+- **Applied AI Tooling:** Tool Calling, Model Context Protocol (MCP), Genkit
 
-**Frameworks & Libraries**  
-Backend: Flask, RabbitMQ, Nats, Consul, Redis, MySQL, PostgreSQL  
-Frontend & Mobile: Vue.js, React, Flutter  
-Machine Learning: PyTorch, TensorFlow, Hugging Face Transformers  
-AI Agent Developerment: Tool Calling, Model Context Protocol, Genkit
-
-**Systems & Infrastructure**  
-Docker, Linux server administration, Nginx, Git-based CI/CD pipelines
+Honors & Awards
+======
+- Third Prize, Huawei ICT Competition (Programming Track, Fujian Province), 2025
+- Third Prize, Huawei ICT Competition (Linux Track, Fujian Province), 2023
+- Second Prize, Program Algorithm Design Competition, Quanzhou Vocational and Technical University, 2022

@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Linxing Huang"
 title_separator          : "-"
 name                     : &name "Linxing Huang"
-description              : &description "personal description"
+description              : &description "Linxing Huang — Software Engineering MSc @ University of Tartu, Backend Engineer (Go, PostgreSQL, Rust) & 0-to-1 Product Builder exploring Web3."
 url                      : "https://me.claret.space" # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "lancehuang245/lancehuang245.github.io"
@@ -25,11 +25,11 @@ author:
   avatar           : "profile.png"
   name             : "Linxing Huang"
   pronouns         : "he/him"
-  bio              : "M.S in Software Engineering"
+  bio              : "Software Engineering MSc @ University of Tartu · Backend & 0-to-1 Builder · Web3"
   location         : "Tartu, Estonia"
   employer         :
   uri              : # URL
-  email            : "linxing@ut.ee"
+  email            : "linxing.huang@ut.ee"
 
   # Academic websites
   academia         : # URL
